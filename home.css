@@ -15,7 +15,6 @@ p { color: var(--copy); line-height: 1.55; }
 .topline { justify-content: flex-start; gap: 18px; }
 .label,small { font-size: 11px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; }
 .label { color: var(--accent); }
-#status { font-size: 13px; color: var(--secondary); font-weight: 700; }
 h1 { font-size: clamp(42px,5.5vw,74px); line-height: 1.05; margin: 14px 0 16px; }
 .welcome p { font-size: clamp(16px,1.4vw,18px); max-width: 450px; }
 .connect { margin: 26px 0 14px; border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; box-shadow: 0 4px 16px #17171906; }
