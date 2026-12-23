@@ -100,3 +100,17 @@ body:has(dialog[open]) { overflow: hidden; }
   .address strong { font-size: 4.2vw; }
   .topline { gap: 8px; flex-wrap: wrap; }
 }
+
+@font-face {
+  font-family: Socicon;
+  src: url("assets/socicon.woff2") format("woff2");
+  font-display: swap;
+}
+.socicon-discord {
+  font-family: Socicon;
+  font-weight: normal;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.socicon-discord::before { content: "\e01d"; }
