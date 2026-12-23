@@ -38,13 +38,11 @@ const tour = document.querySelector('.tour');
 function carousel(container, images) {
   const image = container.querySelector('img');
   const caption = container.querySelector('.caption strong');
-  const counter = container.querySelector('.caption small');
   let index = 0;
   function show(next) {
     index = (next + images.length) % images.length;
     image.src = images[index].src;
     image.alt = caption.textContent = images[index].alt;
-    if (counter) counter.textContent = [index + 1, images.length].map(n => String(n).padStart(2, '0')).join(' / ');
   }
   for (const button of container.querySelectorAll('[data-step]')) {
     button.onclick = () => show(index + Number(button.dataset.step));
@@ -58,7 +56,8 @@ function carousel(container, images) {
 
 const full = carousel(viewer, photos);
 const preview = carousel(tour, photos);
-preview.show(photos.length - 1);
+const featured = tour.querySelector('img').src;
+preview.show(Math.max(0, photos.findIndex(photo => photo.src === featured)));
 function openPhoto(index) {
   full.show(index);
   viewer.showModal();
