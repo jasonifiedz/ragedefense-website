@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="RageDefense - Minecraft Tower Defense">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <link rel="icon" href="assets/tower.svg">
+  <meta property="og:image" content="https://ragedefense.com/assets/aether.jpg">
+  <meta name="description" content="Build towers and fight waves of mobs solo or with a friend in six Minecraft worlds. Join play.ragedefense.com on Java Edition.">
+  <title>RageDefense - Minecraft Tower Defense</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="site-header.css?v=light-2">
+  <link rel="stylesheet" href="home.css">
+  <script src="home.js" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="RageDefense home">
+      <img src="assets/tower.svg" alt="" width="48" height="48">
+      <span class="brand-copy">
+        <strong>RageDefense</strong>
+      </span>
+    </a>
+
+    <nav class="header-nav" aria-label="Primary navigation">
+      <a class="is-current" href="index.html">Home</a>
+      <a href="#features">How to play</a>
+      <a href="#gallery">Worlds</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-button header-button-ghost" href="https://store.ragedefense.com" target="_blank" rel="noreferrer">
+        Store
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"></path><path d="M19 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h6"></path></svg>
+      </a>
+      <a class="header-button header-button-primary" href="https://discord.gg/AZh5Y2TGWc" target="_blank" rel="noreferrer">
+
+        Discord
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="intro wrap" aria-labelledby="title">
+    <div class="welcome">
+      <div class="topline"><span class="label">Minecraft Tower Defense</span><span id="status">1–2 players</span></div>
+      <h1 id="title">RageDefense</h1>
+      <p>Build towers along the path and fight beside them with your sword and bow. Protect the core solo or team up with a friend.</p>
+      <div class="connect">
+        <button class="address" type="button">
+          <span><small>Java Edition</small><strong>play.ragedefense.com</strong></span>
+          <span class="copy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg><span aria-live="polite">Copy</span></span>
+        </button>
+      </div>
+      <div class="help"><span>Java 1.21.8 · Multiplayer → Add Server</span></div>
+    </div>
+    <div class="tour" role="region" aria-label="World tour">
+      <button class="enlarge" aria-label="Enlarge world screenshot">
+        <img src="assets/aether.jpg" alt="Aether" fetchpriority="high">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg>
+      </button>
+      <div class="caption">
+        <div aria-live="polite"><small>06 / 06</small><strong>Overworld</strong></div>
+        <div class="arrows">
+          <button aria-label="Previous image" data-step="-1"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button aria-label="Next image" data-step="1"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block" id="features">
+    <div class="heading"><h2>Your first defense</h2></div>
+    <div class="guides">
+      <article><div><img src="assets/ballista.jpg" alt=""></div>
+        <h3>Build at a bend</h3>
+        <p>Place your Ballista where it can hit enemies twice as they round the corner. Use the clock to start the wave.</p>
+      </article>
+      <article><div><img src="assets/bow.jpg" alt=""></div>
+        <h3>Fight alongside your towers</h3>
+        <p>Draw your bow for distant targets. Switch to your sword when a pack slips past your Ballista.</p>
+      </article>
+      <article><div><img src="assets/golem.jpg" alt=""></div>
+        <h3>Stop the Reinforced Golem</h3>
+        <p>Spend team coins on tower upgrades between waves. The Overworld boss arrives on wave 15.</p>
+      </article>
+    </div>
+  </section>
+  <section class="wrap block" id="gallery">
+    <div class="heading"><h2>Six worlds to defend</h2></div>
+    <div class="gallery">
+      <button><img loading="lazy" src="assets/overworld.jpg" alt="Overworld"><strong>Overworld</strong></button>
+      <button><img loading="lazy" src="assets/cave.jpg" alt="Cave"><strong>Cave</strong></button>
+      <button><img loading="lazy" src="assets/sakura.jpg" alt="Sakura"><strong>Sakura</strong></button>
+      <button><img loading="lazy" src="assets/iceworld.jpg" alt="Iceworld"><strong>Iceworld</strong></button>
+      <button><img loading="lazy" src="assets/inferno.jpg" alt="Inferno"><strong>Inferno</strong></button>
+      <button><img loading="lazy" src="assets/aether.jpg" alt="Aether"><strong>Aether</strong></button>
+    </div>
+  </section>
+  <section class="community">
+    <div class="wrap">
+      <div><h2>Find your team</h2><p>Find a co-op partner and follow server updates on Discord.</p></div>
+      <a href="https://discord.gg/AZh5Y2TGWc" target="_blank" rel="noreferrer"> Join Discord</a>
+    </div>
+  </section>
+</main>
+
+<dialog id="viewer" aria-label="Screenshot viewer">
+  <button class="close" aria-label="Close image">×</button>
+  <img alt="">
+  <div class="caption"><strong aria-live="polite"></strong><div class="arrows">
+          <button aria-label="Previous image" data-step="-1"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button aria-label="Next image" data-step="1"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div></div>
+</dialog>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-brand">
+      <img src="assets/tower.svg" alt="" width="34" height="34">
+      <div><strong>RageDefense</strong><span>Minecraft Tower Defense server.</span></div>
+    </div>
+    <div class="site-footer-links">
+      <nav class="site-footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="#features">How to play</a>
+        <a href="#gallery">Worlds</a>
+        <a href="https://store.ragedefense.com" target="_blank" rel="noreferrer">Store</a>
+      </nav>
+      <a href="https://discord.gg/AZh5Y2TGWc">Discord</a>
+    </div>
+    <p class="site-footer-bottom">© 2026 RageDefense. All rights reserved. Not affiliated with Mojang or Microsoft.</p>
+  </div>
+</footer>
+</body>
+</html>
