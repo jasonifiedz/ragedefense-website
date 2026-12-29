@@ -105,13 +105,15 @@ body:has(dialog[open]) { overflow: hidden; }
   src: url("assets/socicon.woff2") format("woff2");
   font-display: swap;
 }
-.socicon-discord {
+.socicon {
   font-family: Socicon;
   font-weight: normal;
   line-height: 1;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+.socicon-youtube::before { content: "\e0a5"; }
+.socicon-tiktok::before { content: "\e96b"; }
 .socicon-discord::before { content: "\e01d"; }
 
 @container (max-width: 430px) {
@@ -119,4 +121,25 @@ body:has(dialog[open]) { overflow: hidden; }
   .address > span:first-child { display: contents; }
   .address strong { grid-area: 2 / 1 / 3 / -1; font-size: clamp(14px, 5.2cqi, 18px); }
   .copy { grid-area: 1 / 2; padding: 5px 9px; }
+}
+
+.server-promo {
+  display: grid;
+  grid-template-columns: 36% 1fr;
+  align-items: center;
+  margin-bottom: 58px;
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.server-promo img { height: 100%; min-height: 0; aspect-ratio: 16/9; }
+.server-promo div { padding: clamp(24px, 3.5vw, 48px); }
+.server-promo h2 { margin: 6px 0 10px; }
+.server-promo p { max-width: 52ch; }
+.server-promo strong { display: inline-block; margin-top: 16px; color: var(--accent); }
+.server-promo:hover, .server-promo:focus-visible { background: var(--panel); }
+.server-promo:hover strong { text-decoration: underline; }
+@media (max-width: 760px) {
+  .server-promo { grid-template-columns: 1fr; margin-bottom: 30px; }
+  .server-promo img { height: auto; }
 }
